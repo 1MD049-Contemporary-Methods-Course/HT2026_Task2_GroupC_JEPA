@@ -2,8 +2,6 @@
 
 A model that only learned healthy hearts, and got surprised by sick ones.
 
-Group C, 1MD049 Contemporary Methods, Task 2: JEPA and World Models.
-Chidinma Deborah Ezeoke, Dan Zhang and Diyanshu Kundu.
 
 ## Overview
 
