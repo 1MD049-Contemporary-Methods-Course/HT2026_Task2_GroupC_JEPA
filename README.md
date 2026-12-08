@@ -13,6 +13,6 @@ The project is split into three questions, each owned by one group member.
 
 | Part | Question | Owner | Folder |
 |---|---|---|---|
-| Q1 | When in the heartbeat does sickness show? | Chidinma Deborah Ezeoke | |
+| Q1 | When in the heartbeat does sickness show? | Chidinma Deborah Ezeoke | [q1/](q1/) |
 | Q2 | Does motion matter? Video model vs image model | Dan Zhang | [q2/](q2/) |
 | Q3 | Which diseases does it catch, and why? | Diyanshu Kundu | |
